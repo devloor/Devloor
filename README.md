@@ -18,7 +18,7 @@ dashboard, and admin analytics.
 A responsive recreation of the YouTube interface using HTML, CSS, and vanilla
 JavaScript. [View it live](https://devloor.github.io/YouTube-static-clone/).
 
-### Ostrich Behaviour Recognition
+### [Ostrich Behaviour Recognition](https://github.com/devloor/ostrich-behaviour-recognition)
 Final-year thesis research: a PyTorch R(2+1)D-18 video model recognising six
 ostrich behaviours — standing, eating, walking, running, flapping, and
 chasing — for zoo aggression monitoring, with a Gradio early-warning
