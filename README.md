@@ -36,8 +36,3 @@ interface. Trained on 1,141 clips (~74.5 minutes); held-out test macro F1
 I am strengthening my Django and AI skills through project work and the IBM AI
 Engineer programme on Coursera, and I am looking for a paid remote internship
 where I can contribute to real products while learning from an experienced team.
-Later updates
-Add the ostrich repository link after Session 5 is published and checked.
-Add the ShopVault live link only after deployment is tested.
-Add LinkedIn and a professional email only when you are ready for employers
-  to contact you through them.
