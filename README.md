@@ -12,7 +12,7 @@ AI/data or Python/Django web development, 3–6 hours per day.
 ### [ShopVault](https://github.com/devloor/ShopVault)
 An Amazon-inspired e-commerce platform built with Django, including product
 catalogue and search, cart and checkout, orders, wishlists, reviews, a seller
-dashboard, and admin analytics.
+dashboard, and admin analytics. [View it live](https://shopvault-x7g9.onrender.com).
 
 ### [YouTube Frontend Clone](https://github.com/devloor/YouTube-static-clone)
 A responsive recreation of the YouTube interface using HTML, CSS, and vanilla
